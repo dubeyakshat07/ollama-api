@@ -1,14 +1,11 @@
 1. Clone this repository.
-3.  Run the command
-   ```
-   curl http://localhost:11434
-   ```
-   If you see that the Ollama is running. Proceed to the next step.
-3. Do ```cd ollama-api ```
-4. Run ```npm install express axios cors```
-5. Open cmd and run ```node server.js```. You will see that the server has started successfuly. Don't close this cmd window.
-6. Make sure you have the LLM model you are trying to run ```ollama run qwen:1.8b```
-7. Open a new cmd window and run the following code.
+2. Download and install Ollama from ```https://ollama.com/```
+3.  Run the command ``` url http://localhost:11434```. If you see that the Ollama is running. Proceed to the next step.
+4. Do ```cd ollama-api ```
+5. Run ```npm install express axios cors```
+6. Open cmd and run ```node server.js```. You will see that the server has started successfuly. Don't close this cmd window.
+7. Make sure you have the LLM model you are trying to run ```ollama run qwen:1.8b```
+8. Open a new cmd window and run the following code.
 
   ```
   curl -X POST http://localhost:3001/api/generate \
